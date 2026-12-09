@@ -1,0 +1,3 @@
+#pragma once
+#define BSP_I2C_QMI8658A_ADDR_HIGH 0x6a
+#define BSP_I2C_QMI8658A_ADDR_LOW 0x6b
